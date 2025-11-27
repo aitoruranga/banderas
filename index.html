@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flag Quiz Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="glass-container">
+        <!-- Start Screen -->
+        <section id="start-screen" class="screen active">
+            <h1 class="title">Flag Quiz <span class="highlight">World</span></h1>
+            <p class="subtitle">Demuestra tu conocimiento geográfico</p>
+            <p class="subtitle" style="font-size: 0.9rem; margin-top: 0.5rem; color: var(--success);">
+                <span id="total-flags">0</span> Banderas Disponibles
+            </p>
+            <button id="start-btn" class="btn-primary">Comenzar Partida</button>
+            <div class="ranking-preview">
+                <h3>Top Ranking</h3>
+                <ul id="ranking-list-preview">
+                    <!-- Ranking items will be injected here -->
+                </ul>
+            </div>
+        </section>
+
+        <!-- Game Screen -->
+        <section id="game-screen" class="screen hidden">
+            <div class="game-header">
+                <div class="timer-container">
+                    <svg class="timer-svg" viewBox="0 0 100 100">
+                        <circle class="timer-bg" cx="50" cy="50" r="45"></circle>
+                        <circle class="timer-progress" cx="50" cy="50" r="45"></circle>
+                    </svg>
+                    <span id="timer-text">10</span>
+                </div>
+                <div class="score-container">
+                    <span>Puntos: <b id="score">0</b></span>
+                </div>
+                <div class="progress-container">
+                    <span id="question-counter">1 / 20</span>
+                </div>
+            </div>
+
+            <div class="question-container">
+                <div class="flag-wrapper">
+                    <img id="flag-img" src="" alt="Bandera del país">
+                    <div class="loader" id="flag-loader"></div>
+                </div>
+                <div class="options-grid" id="options-container">
+                    <!-- Options will be injected here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- End Screen -->
+        <section id="end-screen" class="screen hidden">
+            <h2>¡Partida Finalizada!</h2>
+            <div class="final-score-box">
+                <p>Tu Puntuación</p>
+                <span id="final-score">0</span>
+            </div>
+
+            <div class="ranking-input-container" id="ranking-input-section">
+                <p>¡Has entrado en el Top 10!</p>
+                <input type="text" id="player-name" placeholder="Tu nombre (3 letras)" maxlength="3">
+                <button id="save-score-btn" class="btn-secondary">Guardar</button>
+            </div>
+
+            <div class="ranking-display">
+                <h3>Tabla de Clasificación</h3>
+                <ul id="ranking-list-final">
+                    <!-- Ranking items will be injected here -->
+                </ul>
+                <!DOCTYPE html>
+                <html lang="es">
+
+                <head>
+                    <meta charset="UTF-8">
+                    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                    <title>Flag Quiz Premium</title>
+                    <link rel="preconnect" href="https://fonts.googleapis.com">
+                    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+                    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap"
+                        rel="stylesheet">
+                    <link rel="stylesheet" href="style.css">
+                </head>
+
+                <body>
+                    <div class="background-blobs">
+                        <div class="blob blob-1"></div>
+                        <div class="blob blob-2"></div>
+                        <div class="blob blob-3"></div>
+                    </div>
+
+                    <main class="glass-container">
+                        <!-- Start Screen -->
+                        <section id="start-screen" class="screen active">
+                            <h1 class="title">Flag Quiz <span class="highlight">World</span></h1>
+                            <p class="subtitle">Demuestra tu conocimiento geográfico</p>
+                            <p class="subtitle" style="font-size: 0.9rem; margin-top: 0.5rem; color: var(--success);">
+                                <span id="total-flags">0</span> Banderas Disponibles
+                            </p>
+                            <button id="start-btn" class="btn-primary">Comenzar Partida</button>
+                            <div class="ranking-preview">
+                                <h3>Top Ranking</h3>
+                                <ul id="ranking-list-preview">
+                                    <!-- Ranking items will be injected here -->
+                                </ul>
+                            </div>
+                        </section>
+
+                        <!-- Game Screen -->
+                        <section id="game-screen" class="screen hidden">
+                            <div class="game-header">
+                                <div class="timer-container">
+                                    <svg class="timer-svg" viewBox="0 0 100 100">
+                                        <circle class="timer-bg" cx="50" cy="50" r="45"></circle>
+                                        <circle class="timer-progress" cx="50" cy="50" r="45"></circle>
+                                    </svg>
+                                    <span id="timer-text">10</span>
+                                </div>
+                                <div class="score-container">
+                                    <span>Puntos: <b id="score">0</b></span>
+                                </div>
+                                <div class="progress-container">
+                                    <span id="question-counter">1 / 20</span>
+                                </div>
+                            </div>
+
+                            <div class="question-container">
+                                <div class="flag-wrapper">
+                                    <img id="flag-img" src="" alt="Bandera del país">
+                                    <div class="loader" id="flag-loader"></div>
+                                </div>
+                                <div class="options-grid" id="options-container">
+                                    <!-- Options will be injected here -->
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- End Screen -->
+                        <section id="end-screen" class="screen hidden">
+                            <h2>¡Partida Finalizada!</h2>
+                            <div class="final-score-box">
+                                <p>Tu Puntuación</p>
+                                <span id="final-score">0</span>
+                            </div>
+
+                            <div class="ranking-input-container" id="ranking-input-section">
+                                <p>¡Has entrado en el Top 10!</p>
+                                <input type="text" id="player-name" placeholder="Tu nombre (3 letras)" maxlength="3">
+                                <button id="save-score-btn" class="btn-secondary">Guardar</button>
+                            </div>
+
+                            <div class="ranking-display">
+                                <h3>Tabla de Clasificación</h3>
+                                <ul id="ranking-list-final">
+                                    <!-- Ranking items will be injected here -->
+                                </ul>
+                            </div>
+
+                            <button id="restart-btn" class="btn-primary">Jugar de Nuevo</button>
+                        </section>
+                    </main>
+
+                    <script src="countries.js"></script>
+                    <script src="script.js"></script>
+                </body>
+
+                </html>
